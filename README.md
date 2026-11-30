@@ -25,4 +25,4 @@ git pull
 ```
 Commit changes he echo Commit changes
 
-!Mi repositorio(img/Captura-repo.png)
+![Mi repositorio](img/Captura-repo.png)
