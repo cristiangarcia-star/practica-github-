@@ -26,3 +26,15 @@ git pull
 Commit changes he echo Commit changes
 
 ![Mi repositorio](img/Captura-repo.png)
+
+
+
+# practica-github
+**Cristian García Rodríguez**
+
+## Que es Git y qué es Github
+>git es una aplicacion que te instalas y guarda los cambios funciona sin internet y github es la inicias desde la que accedes  desde el navegador /internet.
+
+##Glosario:
+|---|---|---|---|
+|---|---|---|---|
