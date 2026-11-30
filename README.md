@@ -10,3 +10,16 @@ Practica de GitHub de Entornos de Desarrollo
 [esto es un enlace](https://github.com/)
 
 ![descripcion](img/images.jpeg)
+
+> es to es una cita
+
+- []hecho y [x] pendiente
+---
+
+|Término|Qué es|
+|------|-------|
+|commit|una foto del proyecto|
+
+```bash
+git pull
+```
