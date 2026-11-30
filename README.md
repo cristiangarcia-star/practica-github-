@@ -9,4 +9,4 @@ Practica de GitHub de Entornos de Desarrollo
 
 [esto es un enlace](https://github.com/)
 
-![descripcion](img/imagen.jpeg)
+![descripcion](img/images.jpeg)
